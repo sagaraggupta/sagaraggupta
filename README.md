@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hi, I'm Sagar 👋
 
-<!--
-**sagaraggupta/sagaraggupta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a B.E. AIML student and a Full-Stack Web Developer (in progress), currently learning the MERN stack and building practical projects to strengthen my skills.
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
+- HTML, CSS, JavaScript
+- Java, C
+- Git & GitHub
+- MERN Stack (learning)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 What I'm Working On
+- Frontend web projects using HTML, CSS, and JavaScript
+- Learning React and backend development with Node.js and MongoDB
+- Improving problem-solving through consistent coding practice
+
+### 🎯 Goals
+- Build real-world full-stack applications
+- Strengthen backend and database skills
+- Prepare for internships and entry-level roles
+
+🔗 LinkedIn: https://www.linkedin.com/in/sagar-ajay-gupta/
